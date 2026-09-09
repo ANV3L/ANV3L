@@ -51,7 +51,7 @@ markdown
 
 ### University
 **[National Research Nuclear University MEPhI](https://roundranking.com/universities/national-research-nuclear-university-mephi-moscow-engineering-physics-institute.html?year=2024&subj=7&dimens=T&1766260446839&1766260446839)**
-- 2nd-year Computer Science student
+- 3nd-year Computer Science student
 
 ### Mathematical Background
 - Mathematical Analysis
