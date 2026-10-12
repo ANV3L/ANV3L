@@ -9,7 +9,6 @@ markdown
 <p align="center"><strong>Programming languages</strong></p>
 <p align="center">
   <img src="https://img.shields.io/badge/C++-0B1120?style=flat&logo=cplusplus&logoColor=00599C" />
-  <img src="https://img.shields.io/badge/Java-0B1120?style=flat&logo=openjdk&logoColor=ED8B00" />
   <img src="https://img.shields.io/badge/Python-0B1120?style=flat&logo=python&logoColor=3776AB" />
 </p>
 
