@@ -57,3 +57,41 @@ markdown
 - Linear Algebra and Analytic Geometry
 - Discrete Mathematics
 - Probability Theory and Mathematical Statistics
+
+## Extra 
+
+
+#### NVIDIA WORKSHOPS
+
+<img width="2530" height="988" alt="Снимок экрана 2026-12-15 125558" src="https://github.com/user-attachments/assets/d5375682-1fa0-42d3-89b8-a77be974a728" />
+
+<table align="left">
+  <thead>
+    <tr>
+      <th>Course</th>
+      <th>Certificate</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Deep Learning</td>
+      <td><a href="https://learn.nvidia.com/certificates?id=HVpzG0v4RfS27lSLA-L1tw"><img src="https://img.shields.io/badge/NVIDIA_Certificate-76B900?style=flat&logo=nvidia&logoColor=white" alt="NVIDIA Certificate" /></a></td>
+    </tr>
+    <tr>
+      <td>Computer Vision for Industrial Inspection</td>
+      <td><a href="https://learn.nvidia.com/certificates?id=1ZYbp7pLS8ii_AdJi3uhAg"><img src="https://img.shields.io/badge/NVIDIA_Certificate-76B900?style=flat&logo=nvidia&logoColor=white" alt="NVIDIA Certificate" /></a></td>
+    </tr>
+    <tr>
+      <td>Accelerated Data Science</td>
+      <td><a href="https://learn.nvidia.com/certificates?id=o0Oq-282S1uRoBBdp4oWEw"><img src="https://img.shields.io/badge/NVIDIA_Certificate-76B900?style=flat&logo=nvidia&logoColor=white" alt="NVIDIA Certificate" /></a></td>
+    </tr>
+    <tr>
+      <td>Computing with CUDA</td>
+      <td><a href="https://learn.nvidia.com/certificates?id=EkLmH20DTO2XAWUzxvwG1w"><img src="https://img.shields.io/badge/NVIDIA_Certificate-76B900?style=flat&logo=nvidia&logoColor=white" alt="NVIDIA Certificate" /></a></td>
+    </tr>
+    <tr>
+      <td>Enhancing Data Science Outcomes With Efficient Workflow</td>
+      <td><a href="https://learn.nvidia.com/certificates?id=NWYuyUCZSbmJL_ses2zJRQ"><img src="https://img.shields.io/badge/NVIDIA_Certificate-76B900?style=flat&logo=nvidia&logoColor=white" alt="NVIDIA Certificate" /></a></td>
+    </tr>
+  </tbody>
+</table>
